@@ -248,5 +248,7 @@ Staff: field-facing appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
